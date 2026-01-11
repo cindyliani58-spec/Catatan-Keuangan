@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "733759027032",
+    "project_id": "catatan-keuangan-76cc7",
+    "storage_bucket": "catatan-keuangan-76cc7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733759027032:android:523857ff99ca82ff69972d",
+        "android_client_info": {
+          "package_name": "com.example.catatankeuangan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "733759027032-s0o8be9ov7ioueuhrfo2kkm7eivu2ccq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.catatankeuangan",
+            "certificate_hash": "80ca6163a7656c66bc24a29c5bf833c8be87875f"
+          }
+        },
+        {
+          "client_id": "733759027032-1oel14965lv11ucaegkof3v8ngbkiu8f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr8Plwze2qeeCn7hDnfpAZ25G0bABAwpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "733759027032-1oel14965lv11ucaegkof3v8ngbkiu8f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
